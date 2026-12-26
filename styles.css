@@ -1004,28 +1004,28 @@ button {
 
   .skills-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 7px;
+    gap: 5px;
     align-content: start;
   }
 
   .skill-group {
-    padding: 8px 10px;
+    padding: 6px 9px;
     justify-content: flex-start;
   }
 
   .skill-group-title {
-    font-size: 10px;
-    margin-bottom: 5px;
+    font-size: 9.5px;
+    margin-bottom: 3px;
   }
 
   .skill-tags {
-    gap: 4px;
+    gap: 3px;
   }
 
   .skill-tag {
-    font-size: 11px;
-    padding: 2px 6px;
-    line-height: 1.25;
+    font-size: 10px;
+    padding: 2px 5px;
+    line-height: 1.2;
   }
 
   /* Projects on Mobile: 2 stacked compact cards per page */
