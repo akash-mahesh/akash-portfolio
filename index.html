@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Akash Mahesh — DevOps Engineer</title>
+  <meta name="description" content="Akash Mahesh — DevOps Engineer & Cloud Consultant based in Chennai. AWS, Docker, Kubernetes, Terraform, CI/CD, and cloud cost optimization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-name">Akash Mahesh</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-role">DevOps Engineer</span>
+      </div>
+
+      <!-- Primary 3-Button Navigation (Desktop) -->
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <button class="nav-btn is-active" type="button" data-tab="about">About</button>
+        <button class="nav-btn" type="button" data-tab="experience">Experience</button>
+        <button class="nav-btn" type="button" data-tab="projects">Projects</button>
+      </nav>
+    </header>
+
+    <!-- Main Single-Screen Viewport -->
+    <main class="viewport" id="viewport">
+      <!-- PANEL 1: ABOUT -->
+      <section class="panel is-active" id="panel-about" aria-label="About Akash Mahesh">
+        <div class="about-grid">
+          <div class="about-main">
+            <p class="eyebrow">Chennai, India · Open to Remote &amp; Consulting</p>
+            <h1 class="headline">
+              DevOps Engineer keeping AWS &amp; Linux apps fast, safe, and low-cost.
+            </h1>
+            <p class="lead">
+              Currently working at <a href="https://www.casagrand.co.in/" target="_blank" rel="noopener noreferrer"><strong>Casagrand</strong></a> handling AWS servers,
+              Docker deployments, PostgreSQL databases, CI/CD pipelines, and cloud security.
+              Before this, I managed <strong>13+ live production apps</strong> including 6 SaaS platforms.
+            </p>
+
+            <div class="actions">
+              <a class="btn" href="resume.html" target="_blank" rel="noopener noreferrer">Download Resume</a>
+              <button class="btn" type="button" id="copyEmailBtn" data-email="iamakashmahesh@gmail.com">Copy Email</button>
+              <a class="btn" href="https://www.linkedin.com/in/akash-mahe" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <span class="metric-value">50% Lower</span>
+                <span class="metric-label">Monthly AWS server bill after right-sizing</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">95% Faster</span>
+                <span class="metric-label">App deployments (45 min → 2–3 min)</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">20+ Apps</span>
+                <span class="metric-label">Live production &amp; staging systems managed</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">0 Downtime</span>
+                <span class="metric-label">Critical disk cleanup (92% full → 32% used)</span>
+              </div>
+            </div>
+
+            <div class="focus-box">
+              <span class="box-title">Core Focus</span>
+              <div class="chip-row">
+                <span class="chip">AWS</span>
+                <span class="chip">Docker</span>
+                <span class="chip">Kubernetes</span>
+                <span class="chip">Terraform</span>
+                <span class="chip">GitHub Actions</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Linux / Nginx</span>
+                <span class="chip">CI/CD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 2: EXPERIENCE & SKILLS -->
+      <section class="panel" id="panel-experience" aria-label="Experience and Skills">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Experience &amp; Skills</h2>
+            <p class="panel-sub">Work timeline and day-to-day infrastructure stack.</p>
+          </div>
+          <!-- Mobile-only sub-switch so Experience stays zero-scroll -->
+          <div class="sub-switch mobile-only" role="tablist" aria-label="Experience view toggle">
+            <button class="sub-btn is-active" type="button" data-exp-view="roles">Roles</button>
+            <button class="sub-btn" type="button" data-exp-view="skills">Skills</button>
+          </div>
+        </div>
+
+        <div class="exp-grid" data-exp-view="roles">
+          <!-- Left: Roles -->
+          <div class="exp-col exp-col-roles">
+            <div class="exp-card-head">
+              <span class="box-title">Work Timeline</span>
+              <div class="pager">
+                <button class="pager-btn" type="button" id="rolePrevBtn" aria-label="Previous role">‹</button>
+                <span class="pager-status" id="rolePageStatus">1 / 4</span>
+                <button class="pager-btn" type="button" id="roleNextBtn" aria-label="Next role">›</button>
+              </div>
+            </div>
+
+            <div id="rolesContainer" class="roles-list"></div>
+          </div>
+
+          <!-- Right: Skills -->
+          <div class="exp-col exp-col-skills">
+            <div class="exp-card-head">
+              <span class="box-title">Technical Stack</span>
+            </div>
+            <div id="skillsContainer" class="skills-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 3: PROJECTS -->
+      <section class="panel" id="panel-projects" aria-label="Projects">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Projects</h2>
+            <p class="panel-sub">Anonymized company work (NDA-safe) and public personal builds.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Project categories">
+            <button class="filter-btn is-active" type="button" data-cat="work">Company Work</button>
+            <button class="filter-btn" type="button" data-cat="personal">Personal</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+
+        <div class="panel-foot">
+          <span class="foot-note" id="projectRangeLabel">Showing 1–4 of 6</span>
+          <div class="pager">
+            <button class="pager-btn" type="button" id="projPrevBtn" aria-label="Previous page">‹ Prev</button>
+            <span class="pager-status" id="projPageStatus">1 / 2</span>
+            <button class="pager-btn" type="button" id="projNextBtn" aria-label="Next page">Next ›</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Bar (Desktop footer / Mobile 3-Button Nav) -->
+    <footer class="bottombar">
+      <div class="footer-meta">
+        <span>iamakashmahesh@gmail.com</span>
+        <span class="meta-dot">·</span>
+        <span>Chennai, India</span>
+        <span class="meta-dot">·</span>
+        <span>© 2026 Akash Mahesh</span>
+      </div>
+
+      <!-- Primary 3-Button Navigation (Mobile) -->
+      <nav class="nav-mobile" aria-label="Mobile navigation">
+        <button class="nav-btn is-active" type="button" data-tab="about">About</button>
+        <button class="nav-btn" type="button" data-tab="experience">Experience</button>
+        <button class="nav-btn" type="button" data-tab="projects">Projects</button>
+      </nav>
+    </footer>
+  </div>
+
+  <!-- Minimal Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

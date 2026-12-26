@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Mahesh — DevOps Engineer Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4;
+      margin: 13mm 15mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+      line-height: 1.44;
+      font-size: 9.8pt;
+      padding: 24px 16px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Preview Toolbar (hidden when printing/saving PDF) */
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 13px;
+      color: #374151;
+    }
+
+    .toolbar-btn {
+      background: #111827;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .toolbar-btn:hover {
+      background: #000000;
+    }
+
+    /* Paper Sheet */
+    .sheet {
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 15mm 16mm;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .sheet + .sheet {
+      margin-top: 20px;
+    }
+
+    /* Header */
+    .header-name {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #111827;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .header-role {
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #111827;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-top: 2px;
+    }
+
+    .header-contact {
+      font-size: 9.4pt;
+      color: #374151;
+      margin-top: 5px;
+    }
+
+    .header-contact a {
+      color: #111827;
+      text-decoration: underline;
+    }
+
+    /* Section Titles */
+    .section {
+      margin-top: 14px;
+    }
+
+    .section-title {
+      font-size: 10.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #111827;
+      padding-bottom: 3px;
+      border-bottom: 1.25px solid #111827;
+      margin-bottom: 7px;
+    }
+
+    /* Bullets */
+    ul {
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 2.8px;
+    }
+
+    li {
+      color: #1f2937;
+      font-size: 9.35pt;
+      line-height: 1.42;
+    }
+
+    /* Roles */
+    .role {
+      margin-top: 10px;
+    }
+
+    .role:first-of-type {
+      margin-top: 4px;
+    }
+
+    .role-head {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #111827;
+      line-height: 1.3;
+    }
+
+    .role-company {
+      font-size: 9.5pt;
+      font-weight: 600;
+      font-style: italic;
+      color: #111827;
+      margin-bottom: 4px;
+    }
+
+    /* Subheadings in Projects */
+    .subhead {
+      font-size: 9.6pt;
+      font-weight: 700;
+      color: #111827;
+      margin-top: 9px;
+      margin-bottom: 3px;
+    }
+
+    .subhead:first-of-type {
+      margin-top: 4px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        box-shadow: none;
+        padding: 0;
+        min-height: auto;
+        max-width: none;
+      }
+
+      .sheet + .sheet {
+        margin-top: 0;
+        page-break-before: always;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>Resume Preview (2 Pages · A4)</strong> — Check details, then click Print / Save as PDF.</span>
+    <button class="toolbar-btn" type="button" onclick="window.print()">Download PDF</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <article class="sheet">
+    <header>
+      <div class="header-name">Akash Mahesh</div>
+      <div class="header-role">DevOps Engineer</div>
+      <div class="header-contact">
+        Chennai, India &nbsp;|&nbsp; +91 63836 05038 &nbsp;|&nbsp;
+        <a href="mailto:iamakashmahesh@gmail.com">iamakashmahesh@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/akash-mahe" target="_blank" rel="noopener noreferrer">linkedin.com/in/akash-mahe</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <ul>
+        <li><strong>3+ years</strong> of experience architecting, deploying, and managing AWS and Linux production environments, including SaaS and enterprise platforms.</li>
+        <li>Cut monthly AWS EC2 compute costs by <strong>50%</strong> through right-sizing with zero downtime and reduced overall cloud spend by <strong>35%</strong>.</li>
+        <li>Reduced deployment time by <strong>95%</strong> (45 min → 2–3 min) via CI/CD optimization and automated workflows saving <strong>10–12 hrs/week</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <ul>
+        <li><strong>Cloud:</strong> AWS</li>
+        <li><strong>AWS Services:</strong> EC2, Lightsail, ECS, EKS, ECR, S3, CloudFront, SES, VPC, Route 53, SNS, Lambda</li>
+        <li><strong>Containers &amp; Orchestration:</strong> Docker, Kubernetes, Amazon ECS, Amazon EKS, Amazon ECR</li>
+        <li><strong>Infrastructure as Code:</strong> Terraform, AWS CloudFormation</li>
+        <li><strong>CI/CD:</strong> Jenkins, GitHub Actions</li>
+        <li><strong>Monitoring &amp; Security:</strong> AWS CloudWatch, HashiCorp Vault, AWS IAM, AWS Secrets Manager</li>
+        <li><strong>Databases:</strong> PostgreSQL, MongoDB Atlas, MySQL</li>
+        <li><strong>Scripting &amp; Version Control:</strong> Python, Bash, YAML, Git, GitHub</li>
+        <li><strong>Operating Systems &amp; Servers:</strong> Linux, Ubuntu, Debian, VPS Hosting, Nginx</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="role">
+        <div class="role-head">DevOps Engineer | Nov 2026 – Present</div>
+        <div class="role-company">Casagrand, Chennai</div>
+        <ul>
+          <li>Cut monthly AWS EC2 cost by <strong>50%</strong> by right-sizing servers based on 6 months of CloudWatch metrics with zero downtime.</li>
+          <li>Cleaned unrotated server and Docker logs, reducing critical disk usage from <strong>92% to 32%</strong> with zero service impact.</li>
+          <li>Set up and manage PostgreSQL databases on AWS Lightsail serving multiple staging environments with isolated access and backups.</li>
+          <li>Owned end-to-end deployments for Dockerized frontend, backend, and admin apps across AWS and Linux servers.</li>
+          <li>Added GitHub Actions checks (validate, type-check, build) before stage deploys to prevent broken releases.</li>
+          <li>Documented server details, database inventories, and traffic-based scaling policies for management and operations teams.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">DevOps Engineer | Nov 2025 – Oct 2026</div>
+        <div class="role-company">Wynsync Technologies Private Limited, Chennai</div>
+        <ul>
+          <li>Architected, deployed, and managed <strong>11+ production environments</strong>, including 5 SaaS products, as the sole DevOps owner.</li>
+          <li>Reduced application deployment time by <strong>95%</strong>, from 45 minutes to 2–3 minutes, through CI/CD pipeline optimization.</li>
+          <li>Containerized microservices with Docker and managed container workloads across Kubernetes/EKS and Amazon ECS.</li>
+          <li>Provisioned and managed AWS infrastructure as code using Terraform and AWS CloudFormation.</li>
+          <li>Reduced cloud infrastructure costs by <strong>35%</strong> through resource optimization and rightsizing.</li>
+          <li>Implemented AWS CloudWatch monitoring and automated recurring workflows, saving <strong>10–12 hours/week</strong> across teams.</li>
+          <li>Managed VPS and Linux server infrastructure with Nginx; used Cloudflare R2 for storage.</li>
+        </ul>
+      </div>
+    </section>
+  </article>
+
+  <!-- PAGE 2 -->
+  <article class="sheet">
+    <section class="section" style="margin-top: 0;">
+      <div class="role" style="margin-top: 0;">
+        <div class="role-head">Technical Support Engineer | Jan 2023 – Oct 2024</div>
+        <div class="role-company">JSL Cosmos</div>
+        <ul>
+          <li>Managed production Linux servers (Ubuntu/Debian) supporting live client applications across VPS and AWS environments.</li>
+          <li>Monitored server uptime and resolved day-to-day performance and stability incidents.</li>
+          <li>Worked with development teams to troubleshoot and resolve production issues across application and infrastructure layers.</li>
+          <li>Assisted with deployments, SSL checks, and routine server backups.</li>
+          <li>Maintained Shopify e-commerce platforms and supported third-party application integrations.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">Technical Support Engineer | Oct 2021 – Aug 2022</div>
+        <div class="role-company">Mahalakshmi Parcel &amp; Logistics Services</div>
+        <ul>
+          <li>Managed IT infrastructure and server administration supporting daily business operations.</li>
+          <li>Diagnosed and resolved technical issues across network, hardware, and server systems.</li>
+          <li>Authored Standard Operating Procedures (SOPs) that reduced average issue resolution time.</li>
+          <li>Performed routine server health checks and maintained backup logs and access controls.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Key Projects</h2>
+
+      <div class="subhead">1. Cloud Infrastructure &amp; Cost Optimization</div>
+      <ul>
+        <li><strong>AWS EC2 Right-Sizing &amp; Disk Recovery:</strong> Right-sized production Graviton EC2 servers using CloudWatch data (<strong>50% cost reduction</strong>) and recovered disk usage from <strong>92% to 32%</strong> with zero downtime.</li>
+        <li><strong>Multi-App Staging PostgreSQL Hub:</strong> Provisioned isolated AWS Lightsail PostgreSQL instances serving multiple staging apps with structured inventories and backups.</li>
+        <li><strong>CI/CD Validation Pipelines:</strong> Implemented GitHub Actions validate, type-check, and build checks for staging branches to prevent faulty deployments.</li>
+      </ul>
+
+      <div class="subhead">2. SaaS Products — 5 Multi-Tenant Platforms</div>
+      <ul>
+        <li><strong>LMS:</strong> Learning management platform for educational institutions using AWS ECS, ECR, S3, CloudFront, SES, MongoDB Atlas, and VPC.</li>
+        <li><strong>CRM:</strong> Customer relationship management platform using AWS ECS, ECR, S3, CloudFront, SES, PostgreSQL, and VPC.</li>
+        <li><strong>Reach:</strong> Email campaign and marketing automation platform using AWS ECS, ECR, CloudFront, SES, PostgreSQL, VPC, and Cloudflare R2.</li>
+        <li><strong>Force:</strong> HRMS platform using AWS ECS, ECR, CloudFront, SES, PostgreSQL, VPC, and Cloudflare R2.</li>
+        <li><strong>DoctorPanel:</strong> Healthcare management platform hosted on VPS/Linux with Nginx and Cloudflare R2.</li>
+      </ul>
+
+      <div class="subhead">3. VPS/Linux Infrastructure — 4 Platforms</div>
+      <ul>
+        <li><strong>MovieBooking:</strong> Online movie ticket booking platform hosted on VPS/Linux using Nginx, MongoDB, AWS SES, AWS SNS, and Cloudflare R2.</li>
+        <li><strong>RestaurantBooking:</strong> Table reservation and food ordering platform deployed on VPS/Linux using Nginx, MongoDB, AWS SES, AWS SNS, and Cloudflare R2.</li>
+        <li><strong>WrenchWise:</strong> IT training institute website with course management hosted on VPS/Linux using Nginx, MongoDB, AWS SES, AWS SNS, and Cloudflare R2.</li>
+        <li><strong>Wynsync:</strong> Corporate website deployed on VPS/Linux using Nginx, MongoDB, AWS SES, AWS SNS, and Cloudflare R2.</li>
+      </ul>
+
+      <div class="subhead">4. Web Platforms &amp; E-Commerce</div>
+      <ul>
+        <li><strong>MyProject.ai:</strong> Construction services platform migrated to AWS ECS, ECR, S3, CloudFront, SES, PostgreSQL, and VPC.</li>
+        <li><strong>Work-Tops:</strong> UK-based Shopify e-commerce platform with custom third-party application integrations.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Key Achievements</h2>
+      <ul>
+        <li><strong>50% lower</strong> monthly AWS EC2 compute costs via CloudWatch-backed right-sizing (zero downtime)</li>
+        <li><strong>95% faster</strong> deployments (45 min → 2–3 min) through CI/CD pipeline optimization</li>
+        <li><strong>92% → 32%</strong> production server disk recovery with zero service interruption</li>
+        <li><strong>35% lower</strong> cloud infrastructure costs and <strong>10–12 hrs/week</strong> saved via automation</li>
+        <li>Managed <strong>20+ production &amp; staging environments</strong> across AWS and Linux</li>
+      </ul>
+    </section>
+  </article>
+</body>
+</html>
