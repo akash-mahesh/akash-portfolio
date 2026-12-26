@@ -45,6 +45,27 @@
       color: #374151;
     }
 
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toolbar-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: #374151;
+      text-decoration: none;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 7px 12px;
+    }
+
+    .toolbar-link:hover {
+      border-color: #111827;
+      color: #111827;
+    }
+
     .toolbar-btn {
       background: #111827;
       color: #ffffff;
@@ -197,8 +218,11 @@
 </head>
 <body>
   <div class="toolbar">
-    <span><strong>Resume Preview (2 Pages · A4)</strong> — Check details, then click Print / Save as PDF.</span>
-    <button class="toolbar-btn" type="button" onclick="window.print()">Download PDF</button>
+    <span><strong>Akash M — Resume Preview</strong></span>
+    <div class="toolbar-actions">
+      <a class="toolbar-link" href="index.html">← Back to Portfolio</a>
+      <button class="toolbar-btn" type="button" onclick="window.print()">Download PDF</button>
+    </div>
   </div>
 
   <!-- PAGE 1 -->
