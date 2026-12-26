@@ -277,6 +277,56 @@ button {
   color: #ffffff;
 }
 
+.consult-note {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.consult-note a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.consult-note a::before {
+  content: '';
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 7px;
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--border-angle),
+    transparent 0deg 255deg,
+    var(--text) 315deg 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: roleNextBorderRun 2.8s linear infinite;
+}
+
+.consult-note a:hover {
+  background: var(--text);
+  color: #ffffff;
+}
+
 .about-grid > * {
   min-width: 0;
 }
@@ -880,6 +930,11 @@ button {
     padding: 11px 6px;
     font-size: 12px;
     width: 100%;
+  }
+
+  .consult-note {
+    margin-top: 12px;
+    font-size: 12px;
   }
 
   .metrics-grid {
