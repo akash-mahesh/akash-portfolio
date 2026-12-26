@@ -3,7 +3,7 @@ const ROLES = [
   {
     current: true,
     title: 'DevOps Engineer',
-    company: 'Casagrand · Chennai',
+    company: 'Casagrand Premier Builder Limited · Chennai',
     companyUrl: 'https://www.casagrand.co.in/',
     period: 'Nov 2026 – Present',
     bullets: [
