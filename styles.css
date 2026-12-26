@@ -763,7 +763,7 @@ button {
 @media (max-width: 860px) {
   .shell {
     padding: 0 16px;
-    grid-template-rows: 52px minmax(0, 1fr) 64px;
+    grid-template-rows: 52px minmax(0, 1fr) 86px;
   }
 
   .brand-sep,
@@ -771,9 +771,24 @@ button {
     display: none;
   }
 
-  .nav-desktop,
-  .footer-meta {
+  .nav-desktop {
     display: none;
+  }
+
+  .bottombar {
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 0 6px;
+  }
+
+  .footer-meta {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 5px;
+    font-size: 10.5px;
+    white-space: nowrap;
   }
 
   /* 3-Button Mobile Bottom Navigation */
