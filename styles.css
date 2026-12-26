@@ -374,6 +374,7 @@ button {
 }
 
 .exp-col {
+  position: relative;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -382,6 +383,26 @@ button {
   flex-direction: column;
   min-height: 0;
   overflow: hidden;
+}
+
+.exp-col-skills::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--border-angle),
+    transparent 0deg 265deg,
+    var(--text) 325deg 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: roleNextBorderRun 4s linear infinite;
 }
 
 .exp-card-head {
