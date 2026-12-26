@@ -188,8 +188,6 @@ const projPrevBtn = document.getElementById('projPrevBtn');
 const projNextBtn = document.getElementById('projNextBtn');
 const projPageStatus = document.getElementById('projPageStatus');
 const projectRangeLabel = document.getElementById('projectRangeLabel');
-const copyEmailBtn = document.getElementById('copyEmailBtn');
-const toast = document.getElementById('toast');
 
 // ===== PRIMARY 3-BUTTON NAVIGATION =====
 function setTab(tab) {
@@ -327,25 +325,6 @@ projPrevBtn.addEventListener('click', () => {
 projNextBtn.addEventListener('click', () => {
   projPage += 1;
   renderProjects();
-});
-
-// ===== COPY EMAIL =====
-let toastTimer;
-function showToast(msg) {
-  toast.textContent = msg;
-  toast.classList.add('is-visible');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2000);
-}
-
-copyEmailBtn.addEventListener('click', async () => {
-  const email = copyEmailBtn.dataset.email;
-  try {
-    await navigator.clipboard.writeText(email);
-    showToast(`Copied: ${email}`);
-  } catch {
-    showToast(email);
-  }
 });
 
 // ===== RESPONSIVE RE-PAGINATION =====
